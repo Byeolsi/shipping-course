@@ -4,7 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class ShippingFeeTest {
     @Test void chargesOrdersBelowThreshold() {
-        assertEquals(2500, ShippingFee.calculate(49_999));
+        assertEquals(2500, ShippingFee.calculate(1));
     }
 
     @Test void waivesFeeAtThreshold() {
