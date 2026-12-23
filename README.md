@@ -7,3 +7,4 @@
 - 레지스트리는 `localhost:15000`
 - Kubernetes 명령은 실습용 `course.kubeconfig`와 `kind-mid-course` context 사용
 - `../recipes`에는 12·17·18회차 Jenkinsfile 예제
+Check the automatic main build.
