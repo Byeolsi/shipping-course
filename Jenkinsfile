@@ -11,5 +11,11 @@ pipeline {
                 always { junit 'target/surefire-reports/*.xml' }
             }
         }
+        stage('Deploy local') {
+            when { branch 'main' }
+            steps {
+                sh 'sh scripts/deploy-local.sh'
+            }
+        }
     }
 }
