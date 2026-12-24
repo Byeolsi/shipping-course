@@ -9,3 +9,4 @@
 - `../recipes`에는 12·17·18회차 Jenkinsfile 예제
 Check the automatic main build.
 Lesson 4 - verify the Jenkins merge rule.
+Lesson 5 - verify the merge webhook.
